@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LifeLine - Blood Donor Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>❤️ LifeLine</h1>
+        <p>Connecting Lives Through Blood Donation</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#register">Register</a>
+        <a href="#find">Find Donor</a>
+        <a href="#request">Blood Request</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <h2>Donate Blood, Save Lives!</h2>
+
+        <p>
+            A single drop of blood can make a huge difference.
+            Help people during medical emergencies.
+        </p>
+
+        <a href="#register" class="btn">Become a Donor</a>
+
+        <a href="#find" class="btn">Find Blood Donor</a>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About LifeLine</h2>
+
+        <p>
+            LifeLine is a community-based blood donor finder
+            website that connects blood donors with patients
+            who need blood during emergencies.
+        </p>
+
+    </section>
+
+    <!-- Donor Registration -->
+    <section id="register">
+
+        <h2>Become a Blood Donor</h2>
+
+        <form id="donorForm">
+
+            <input type="text" id="name"
+                placeholder="Enter Your Name" required>
+
+            <input type="number" id="age"
+                placeholder="Enter Your Age" required min="18">
+
+            <select id="bloodGroup" required>
+
+                <option value="">Select Blood Group</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+
+            </select>
+
+            <input type="text" id="location"
+                placeholder="Enter Your City" required>
+
+            <input type="tel" id="phone"
+                placeholder="Enter Phone Number" required>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+        <p id="registerMessage"></p>
+
+    </section>
+
+    <!-- Find Donor Section -->
+    <section id="find">
+
+        <h2>Find a Blood Donor</h2>
+
+        <select id="searchGroup">
+
+            <option value="">Select Blood Group</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+
+        </select>
+
+        <input type="text" id="searchLocation"
+            placeholder="Enter Your City">
+
+        <button onclick="findDonors()">Search Donors</button>
+
+        <div id="donorResults"></div>
+
+    </section>
+
+    <!-- Emergency Request -->
+    <section id="request">
+
+        <h2>Emergency Blood Request</h2>
+
+        <form id="requestForm">
+
+            <input type="text" id="patientName"
+                placeholder="Patient Name" required>
+
+            <select id="requestGroup" required>
+
+                <option value="">Required Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+
+            </select>
+
+            <input type="text" id="hospital"
+                placeholder="Hospital Name and Location" required>
+
+            <input type="tel" id="requestPhone"
+                placeholder="Contact Number" required>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+        <p id="requestMessage"></p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 LifeLine | Every Drop Counts ❤️</p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
